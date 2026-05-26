@@ -1,0 +1,49 @@
+# Serverless Performance Optimization for Sustainable Intelligent Cloud Systems
+
+Experimental evaluation of warm-up, caching, and concurrency techniques for improving serverless application performance under high-load conditions.
+
+## Overview
+
+This project investigates practical optimization techniques for serverless-style cloud applications operating under intensive workloads. The research focuses on reducing cold start latency, improving throughput, and increasing system stability through several optimization strategies.
+
+The implementation simulates a lightweight serverless architecture using Python and Flask, combined with load testing and performance monitoring tools.
+
+The following optimization approaches are evaluated:
+
+- Warm-up mechanism
+- Redis-based caching
+- Concurrent request processing
+- Combined optimization approach
+
+The experiments analyze how these methods affect:
+
+- Response latency
+- Throughput
+- Error rate
+- System stability under high concurrency
+
+---
+
+## Technologies Used
+
+- Python
+- Flask
+- Redis
+- Locust
+- ThreadPoolExecutor
+- Docker (optional)
+
+---
+
+## Project Structure
+
+```text
+serverless-performance-optimization/
+│
+├── app/                     # Flask server application
+├── locust/                  # Load testing scripts
+├── datasets/                # Experimental CSV results
+├── graphs/                  # Generated figures and charts
+├── docs/                    # Research materials
+├── requirements.txt
+└── README.md
